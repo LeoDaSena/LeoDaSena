@@ -1,8 +1,10 @@
 # LeoDaSena
-## Hello, Devs!!
+## Hi, Devs!!
 
 
-## 💬 Com experiência em NOC, redes e monitoramento de infraestrutura, busco transição para Site Reliability Engineering (SRE), focado em escalabilidade, confiabilidade e automação de sistemas. Com sólida base em automação e monitoramento, estou aprimorando habilidades em DevOps, containers (Docker, Kubernetes) e cloud computing (AWS, GCP). Motivado a aplicar práticas de SRE para tornar sistemas mais resilientes e eficientes.
+## 💬 Profissional de Infraestrutura e Monitoramento, com experiência em ambientes NOC.
+
+Estudando e praticando Linux, cloud (AWS), redes, automação e observabilidade, com foco em estabilidade e melhoria contínua. Motivado a aplicar práticas de SRE para tornar sistemas mais resilientes e eficientes.
 
 ## Estou aprendendo
 <img loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" height="40"/> <img loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="40" height="40"/> <img loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40"/>
